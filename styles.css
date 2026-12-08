@@ -186,6 +186,7 @@ h1, h2, h3 { margin: 0; font-weight: 500; letter-spacing: -0.03em; line-height: 
 .service-list li::before { content: counter(s, decimal-leading-zero); color: var(--ink-3); font-size: 0.95rem; padding-top: 0.6em; }
 .service-list h2 { font-size: clamp(1.6rem, 2.8vw, 2.6rem); letter-spacing: -0.03em; }
 .service-list p { color: var(--ink-2); margin: 0; font-size: 1.05rem; max-width: 46ch; }
+.tools-note { color: var(--ink-3); font-size: 0.95rem; margin: clamp(20px, 2.5vw, 32px) 0 0; }
 
 /* ---------- about ---------- */
 .about {
